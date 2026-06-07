@@ -1,0 +1,20 @@
+[project]
+name = "course-deep-learning-with-pytorch"
+version = "0.1.0"
+description = "Deep Learning with PyTorch course materials"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2.0",
+    "torchvision>=0.17.0",
+    "numpy>=1.26.0",
+    "pandas>=2.1.0",
+    "scikit-learn>=1.4.0",
+    "Pillow>=10.0.0",
+    "joblib>=1.3.0",
+    "matplotlib>=3.8.0",
+    "tqdm>=4.66.0",
+    "gradio>=4.0.0",
+    "ipykernel>=6.29.0",
+    "jupyter>=1.0.0",
+]
